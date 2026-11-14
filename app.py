@@ -2,13 +2,13 @@
 AI Cardio Health Risk Checker (Improved)
 ----------------------------------------
 Improvements added:
-- Personalized recommendations
-- Risk vs average comparison
-- Input validation warnings
-- Lifestyle score
-- What-if mode (quit smoking)
-- Downloadable result summary
-- Cleaner layout
+•	Personalized recommendations
+•	Risk vs average comparison
+•	Input validation warnings
+•	Lifestyle score
+•	What-if mode (quit smoking)
+•	Downloadable result summary
+•	Cleaner layout
 """
 
 import json
